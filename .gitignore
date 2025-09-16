@@ -1,0 +1,19 @@
+# compiled program
+build/
+logger
+
+# object files
+*.o
+*.obj
+
+# Python cache
+__pycache__/
+*.pyc
+
+# virtual environments
+.venv/
+
+# IDE/editor junk
+.vscode/
+.idea/
+.DS_Store
